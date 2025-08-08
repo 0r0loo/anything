@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+.pnp.cjs
+.pnp.loader.mjs
+install-state.gz
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Cache directories
+.turbo/
+.cache/
+
+# Logs
+*.log
+
+# Environment files
+.env*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Package files
+yarn.lock
+package-lock.json
+
+# Config files that shouldn't be formatted
+*.config.js
+*.config.ts
+*.config.mjs
